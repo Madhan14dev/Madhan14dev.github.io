@@ -1,28 +1,28 @@
 @font-face {
   font-family: "Instrument Serif";
-  src: url("assets/instrument-normal.woff2") format("woff2");
+  src: url("/assets/instrument-normal.woff2") format("woff2");
   font-style: normal;
   font-weight: 400;
-  font-display: swap;
+  font-display: optional;
 }
 @font-face {
   font-family: "Instrument Serif";
-  src: url("assets/instrument-italic.woff2") format("woff2");
+  src: url("/assets/instrument-italic.woff2") format("woff2");
   font-style: italic;
   font-weight: 400;
-  font-display: swap;
+  font-display: optional;
 }
 @font-face {
   font-family: "DM Sans";
-  src: url("assets/dm-sans.woff2") format("woff2");
+  src: url("/assets/dm-sans.woff2") format("woff2");
   font-weight: 400 700;
-  font-display: swap;
+  font-display: optional;
 }
 @font-face {
   font-family: "IBM Plex Mono";
-  src: url("assets/plex-mono.woff2") format("woff2");
+  src: url("/assets/plex-mono.woff2") format("woff2");
   font-weight: 400;
-  font-display: swap;
+  font-display: optional;
 }
 
 :root {
@@ -594,7 +594,7 @@ h3 { color: var(--navy-deep); font-size: clamp(32px, 3.3vw, 50px); line-height: 
 .case-link:hover { text-decoration: underline; text-underline-offset: 4px; }
 .case-link-light { color: var(--panel-accent); }
 .architecture { border: 1px solid #697c8e; background: #2b4053; padding: 16px 18px; }
-.architecture h4 { color: var(--panel-text); font: 400 11px/1.5 var(--mono); letter-spacing: .07em; text-transform: uppercase; }
+.architecture h3, .architecture h4 { color: var(--panel-text); font: 400 11px/1.5 var(--mono); letter-spacing: .07em; text-transform: uppercase; }
 .architecture-flow { list-style: none; padding: 0; margin: 13px 0; display: grid; gap: 15px; }
 .architecture-flow li { position: relative; display: grid; gap: 2px; border: 1px solid #8292a2; background: #354c61; padding: 10px 12px; }
 .architecture-flow li:not(:last-child)::after { position: absolute; content: "↓"; color: #d5dfe6; left: 50%; top: 100%; transform: translate(-50%,1px); line-height: 13px; font: 400 14px/1 Arial,sans-serif; }
