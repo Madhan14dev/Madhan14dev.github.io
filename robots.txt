@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://madhan14dev.github.io/sitemap.xml

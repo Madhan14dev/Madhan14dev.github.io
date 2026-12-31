@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f0e9">
+  <meta name="description" content="Case study: self-hosted agreement extraction using MiniCPM-OCR, Gemma 4, llama.cpp, validation and an improvement from 80.6% to 90.3% on a sample evaluation set.">
+  <title>Intelligent Agreement Processing | Madhan J</title>
+  <link rel="canonical" href="https://madhan14dev.github.io/case-studies/agreement-processing.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Intelligent Agreement Processing | Madhan J">
+  <meta property="og:description" content="Case study: self-hosted agreement extraction using MiniCPM-OCR, Gemma 4, llama.cpp, validation and an improvement from 80.6% to 90.3% on a sample evaluation set.">
+  <meta property="og:url" content="https://madhan14dev.github.io/case-studies/agreement-processing.html">
+  <meta property="og:image" content="https://madhan14dev.github.io/assets/social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="../assets/instrument-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="../" aria-label="Madhan J, home">M<span>J</span></a>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="../#work">Work</a><a href="../#public-projects">Projects</a><a href="../#experience">Experience</a><a href="../#skills">Skills</a><a href="../#contact">Contact</a>
+      </nav>
+      <a class="resume-link" href="../assets/Madhan_J_Resume.pdf" download>Resume <span class="arrow arrow-down" aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="wrap case-hero" aria-labelledby="case-title">
+      <a class="inline-link" href="../#work">← Professional work</a>
+      <p class="eyebrow">Professional work · Local inference</p>
+      <h1 id="case-title">Intelligent Agreement Processing</h1>
+      <p class="case-intro">Self-hosted OCR and LLM extraction that validates structured agreement fields against the source document and supports human review and exports.</p>
+    </section>
+    <div class="wrap case-page">
+      <section class="case-section" aria-labelledby="case-section-1"><h2 id="case-section-1">The problem</h2><div class="case-section-body"><p>Agreements contain information that must be extracted consistently into structured fields. Documents may contain selectable text or scanned pages, and extracted values need validation against their source before downstream use.</p></div></section>
+      <section class="case-section" aria-labelledby="case-section-2"><h2 id="case-section-2">My contribution</h2><div class="case-section-body"><ul><li>Developed the extraction workflow using direct PDF text parsing and MiniCPM-OCR for scanned inputs.</li><li>Integrated self-hosted Gemma 4 inference using llama.cpp and a quantized 4B model.</li><li>Implemented source validation, pattern-matching fallback and human review.</li><li>Supported document lifecycle tracking, SQL storage, and CSV/XLSX export for downstream use.</li></ul></div></section>
+      <section class="case-section" aria-labelledby="case-section-3"><h2 id="case-section-3">Architecture</h2><div class="case-section-body"><div class="architecture"><h4>Simplified extraction workflow</h4><ol class="architecture-flow"><li><strong>Read source document</strong><span>Direct PDF text · MiniCPM-OCR for scans</span></li><li><strong>Extract structured fields</strong><span>Gemma 4 · llama.cpp · quantized 4B model</span></li><li><strong>Validate and recover</strong><span>Source checks · regex fallback</span></li><li><strong>Human review and tracking</strong><span>Verification · document lifecycle</span></li><li><strong>Store and export</strong><span>SQL · CSV · XLSX</span></li></ol><p class="figure-label">Logical overview; source examples are confidential.</p></div></div></section>
+      <section class="case-section" aria-labelledby="case-section-4"><h2 id="case-section-4">Technical challenges</h2><div class="case-section-body"><ul><li><strong>Mixed document quality:</strong> use existing PDF text where available, with OCR for scans.</li><li><strong>Extraction reliability:</strong> validate model-generated fields against source text and use deterministic fallbacks where appropriate.</li><li><strong>Deployment constraints:</strong> self-host inference and use a quantized model to support local execution.</li></ul></div></section>
+      <section class="case-section" aria-labelledby="case-section-5"><h2 id="case-section-5">Evaluation and outcome</h2><div class="case-section-body"><div class="case-summary"><span class="eyebrow">Field extraction accuracy · sample evaluation</span><strong>80.6% → 90.3%</strong><span>+9.7 percentage points using a quantized 4B model</span></div><p>The improvement was observed on a sample evaluation set, not a broad production benchmark. Sample size and confidential documents are not published here. The workflow also supports verification, lifecycle tracking and structured exports.</p></div></section>
+      <div class="case-navigation">
+        <a class="action-secondary" href="../#work">Back to professional work</a>
+        <a class="inline-link" href="../#contact">Contact me <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap footer"><span>Madhan J · AI Engineer</span><a class="inline-link" href="../">Portfolio <span class="arrow" aria-hidden="true">↗</span></a></footer>
+</body>
+</html>

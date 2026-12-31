@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f0e9">
+  <meta name="description" content="Case study: Madhan J’s contributions to an enterprise audit assistance workflow, agentic RAG architecture, hybrid retrieval, and AI evaluation.">
+  <title>AI-Powered Audit Assistance | Madhan J</title>
+  <link rel="canonical" href="https://madhan14dev.github.io/case-studies/audit-assistance.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="AI-Powered Audit Assistance | Madhan J">
+  <meta property="og:description" content="Case study: Madhan J’s contributions to an enterprise audit assistance workflow, agentic RAG architecture, hybrid retrieval, and AI evaluation.">
+  <meta property="og:url" content="https://madhan14dev.github.io/case-studies/audit-assistance.html">
+  <meta property="og:image" content="https://madhan14dev.github.io/assets/social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="../assets/instrument-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="../" aria-label="Madhan J, home">M<span>J</span></a>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="../#work">Work</a><a href="../#public-projects">Projects</a><a href="../#experience">Experience</a><a href="../#skills">Skills</a><a href="../#contact">Contact</a>
+      </nav>
+      <a class="resume-link" href="../assets/Madhan_J_Resume.pdf" download>Resume <span class="arrow arrow-down" aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="wrap case-hero" aria-labelledby="case-title">
+      <a class="inline-link" href="../#work">← Professional work</a>
+      <p class="eyebrow">Professional work · Agentic RAG</p>
+      <h1 id="case-title">AI-Powered Audit Assistance</h1>
+      <p class="case-intro">An evidence-grounded financial analysis workflow that turns PDF and Excel documents into structured reports using hybrid retrieval, agent orchestration, tools, and validation.</p>
+    </section>
+    <div class="wrap case-page">
+      <section class="case-section" aria-labelledby="case-section-1"><h2 id="case-section-1">The problem</h2><div class="case-section-body"><p>Financial analysis depends on evidence spread across heterogeneous PDF and Excel inputs. Search alone does not turn that evidence into a reliable analytical report; a workflow must normalize the data, retrieve relevant supporting records, carry out analysis and produce structured outputs that can be reviewed.</p></div></section>
+      <section class="case-section" aria-labelledby="case-section-2"><h2 id="case-section-2">My contribution</h2><div class="case-section-body"><p>I contributed to the broader enterprise audit assistance platform and owned a dedicated financial analysis workflow within it.</p><ul><li>Integrated ingestion, normalization, retrieval, analysis and report generation.</li><li>Implemented routing, planning, memory, tool/function calling and human-in-the-loop review with LangChain and LangGraph.</li><li>Developed and integrated Python/FastAPI backend components using Pydantic, Polars, DuckDB, PostgreSQL and Valkey.</li><li>Worked with self-hosted vLLM inference, structured output validation, guardrails, and retry/fallback handling.</li></ul></div></section>
+      <section class="case-section" aria-labelledby="case-section-3"><h2 id="case-section-3">Architecture</h2><div class="case-section-body"><div class="architecture"><h4>Simplified logical workflow</h4><ol class="architecture-flow"><li><strong>Document ingestion and normalization</strong><span>PDF · Excel · Polars · DuckDB</span></li><li><strong>Evidence retrieval</strong><span>Keyword + semantic search · PostgreSQL · pgvector · metadata filters</span></li><li><strong>Ranking and selection</strong><span>Query expansion · RRF · BGE reranking</span></li><li><strong>Agent orchestration and tool execution</strong><span>LangChain · LangGraph · vLLM · analysis tools</span></li><li><strong>Validation and human review</strong><span>Pydantic schemas · guardrails · retries · fallbacks</span></li><li><strong>Structured analysis report</strong><span>FastAPI · source-grounded results</span></li></ol><div class="architecture-note"><strong>Evaluation and observability</strong><span>RAGAS · DeepEval · Pytest · Phoenix tracing</span></div><p class="figure-label">Logical overview, not an internal production network diagram.</p></div></div></section>
+      <section class="case-section" aria-labelledby="case-section-4"><h2 id="case-section-4">Technical challenges</h2><div class="case-section-body"><ul><li><strong>Evidence relevance:</strong> combined keyword and vector retrieval, metadata filtering, reciprocal rank fusion and BGE reranking rather than relying on a single search method.</li><li><strong>Agent execution:</strong> structured multi-step analysis with tool calling, routing and review so that the model could operate within an explicit workflow.</li><li><strong>Reliability:</strong> added schema validation, retries, fallback paths and tracing to handle failed steps and inspect results.</li></ul></div></section>
+      <section class="case-section" aria-labelledby="case-section-5"><h2 id="case-section-5">Evaluation and outcome</h2><div class="case-section-body"><p>Used Pytest for regression checks, RAGAS and DeepEval for AI evaluation, and Phoenix tracing for visibility into retrieval and agent executions. The implemented workflow supports structured, evidence-grounded financial analysis and human review.</p><p>No confidential client data, internal reports, or unverified latency and accuracy improvements are published here.</p></div></section>
+      <div class="case-navigation">
+        <a class="action-secondary" href="../#work">Back to professional work</a>
+        <a class="inline-link" href="../#contact">Contact me <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap footer"><span>Madhan J · AI Engineer</span><a class="inline-link" href="../">Portfolio <span class="arrow" aria-hidden="true">↗</span></a></footer>
+</body>
+</html>

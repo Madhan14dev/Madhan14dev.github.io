@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f0e9">
+  <meta name="description" content="Reproduced clean PASS and seeded F001 BLOCK decisions for a deterministic 20-case RAG quick gate in Madhan J’s public LLM evaluation harness.">
+  <title>LLM Evaluation Harness: Quick Gate | Madhan J</title>
+  <link rel="canonical" href="https://madhan14dev.github.io/case-studies/evaluation-harness.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="LLM Evaluation Harness: Quick Gate | Madhan J">
+  <meta property="og:description" content="Reproduced clean PASS and seeded F001 BLOCK decisions for a deterministic 20-case RAG quick gate in Madhan J’s public LLM evaluation harness.">
+  <meta property="og:url" content="https://madhan14dev.github.io/case-studies/evaluation-harness.html">
+  <meta property="og:image" content="https://madhan14dev.github.io/assets/social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="../assets/instrument-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="../" aria-label="Madhan J, home">M<span>J</span></a>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="../#work">Work</a><a href="../#public-projects">Projects</a><a href="../#experience">Experience</a><a href="../#skills">Skills</a><a href="../#contact">Contact</a>
+      </nav>
+      <a class="resume-link" href="../assets/Madhan_J_Resume.pdf" download>Resume <span class="arrow arrow-down" aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="wrap case-hero" aria-labelledby="case-title">
+      <a class="inline-link" href="../#public-projects">← Public projects</a>
+      <p class="eyebrow">Public project · Reproduced evaluation</p>
+      <h1 id="case-title">LLM Evaluation Harness: Quick Gate</h1>
+      <p class="case-intro">A local, deterministic reproduction of the clean RAG gate and one seeded retrieval fault, using the public evaluation harness.</p>
+    </section>
+    <div class="wrap case-page">
+      <section class="case-section" aria-labelledby="case-section-1"><h2 id="case-section-1">Purpose</h2><div class="case-section-body"><p>The harness is an in-progress evaluation framework that detects regressions in LLM applications and can block failing changes in CI. It currently uses a deterministic stand-in RAG application, versioned cases, typed result contracts and policy-driven gates.</p><p>The reproduction below demonstrates the quick gate on the public code snapshot and its existing F001 fault. It does not establish live LLM quality or full fault-catalogue coverage.</p></div></section>
+      <section class="case-section" aria-labelledby="case-section-2"><h2 id="case-section-2">Reproduced results</h2><div class="case-section-body"><div class="proof-pair"><div><strong>PASS</strong><span>Clean run · exit code 0</span></div><div><strong>BLOCK</strong><span>F001 seeded retrieval fault · exit code 1</span></div></div><div class="report-table-wrap" tabindex="0" role="region" aria-label="Quick gate metric comparison"><table class="report-table"><caption>Clean reference vs. F001 (observed mean; scored cases)</caption><thead><tr><th scope="col">Metric</th><th scope="col">Clean</th><th scope="col">F001</th><th scope="col">Fault outcome</th></tr></thead><tbody><tr><td>Retrieval hit@k</td><td>1.000 (16)</td><td>0.000 (16)</td><td class="result-block">BLOCK</td></tr><tr><td>Refusal correctness</td><td>1.000 (20)</td><td>0.400 (20)</td><td class="result-block">BLOCK</td></tr><tr><td>Citation validity</td><td>1.000 (16)</td><td>1.000 (4)</td><td class="result-block">BLOCK</td></tr><tr><td>Citation correctness</td><td>1.000 (16)</td><td>0.000 (4)</td><td class="result-block">BLOCK</td></tr></tbody></table></div><p>Citation validity blocks despite a mean of 1.000 because the fault leaves only 4 scored cases, below the gate's minimum of 10. Citation correctness also has insufficient scored cases.</p></div></section>
+      <section class="case-section" aria-labelledby="case-section-3"><h2 id="case-section-3">How it was reproduced</h2><div class="case-section-body"><p>The public repository snapshot at <a class="text-link" href="https://github.com/Madhan14dev/LLM_evaluation_harness/tree/33caa354bdda53d62741610c97b196b7fb034dad" target="_blank" rel="noopener noreferrer"><code>33caa35</code></a> was copied to a temporary workspace. The clean quick gate was run, then the existing F001 patch was applied locally to drop the top retrieved passage. The gate was re-run and the patch was reverted. No source repository changes were made.</p><pre class="report-command">uv sync --locked
+uv run evalharness gate --policy policies/knowledge_intelligence.yaml --level quick</pre><p>The reproduction used the repository's CLI entry point with Python and the installed Pydantic/PyYAML dependencies, rather than installing the locked environment. The displayed command is the repository's standard setup and gate command.</p></div></section>
+      <section class="case-section" aria-labelledby="case-section-4"><h2 id="case-section-4">Scope and artifacts</h2><div class="case-section-body"><p><strong>Dataset:</strong> ki-v0.1, 20 cases. <strong>Application version:</strong> 0.2.0. <strong>Model:</strong> standin-extractive-v1. <strong>Dependency lock hash:</strong> 5d87201a6119 (repository lock file).</p><p>These are local reproducibility results for a deterministic simulated application. The broader evaluation harness remains in progress.</p><div class="card-actions"><a class="action-secondary" href="../reports/clean-quick-gate.md" download>Clean report <span class="arrow arrow-down" aria-hidden="true">↓</span></a><a class="action-secondary" href="../reports/f001-quick-gate.md" download>F001 report <span class="arrow arrow-down" aria-hidden="true">↓</span></a></div><div class="card-actions"><a class="inline-link" href="https://github.com/Madhan14dev/LLM_evaluation_harness" target="_blank" rel="noopener noreferrer">Source repository <span class="arrow" aria-hidden="true">↗</span></a><a class="inline-link" href="https://github.com/Madhan14dev/LLM_evaluation_harness/blob/main/.github/workflows/quick-gate.yml" target="_blank" rel="noopener noreferrer">CI workflow <span class="arrow" aria-hidden="true">↗</span></a></div></div></section>
+      <div class="case-navigation">
+        <a class="action-secondary" href="../#public-projects">Back to public projects</a>
+        <a class="inline-link" href="../#contact">Contact me <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap footer"><span>Madhan J · AI Engineer</span><a class="inline-link" href="../">Portfolio <span class="arrow" aria-hidden="true">↗</span></a></footer>
+</body>
+</html>
