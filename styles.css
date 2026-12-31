@@ -405,6 +405,10 @@ h3 { color: var(--navy-deep); font-size: clamp(32px, 3.3vw, 50px); line-height: 
 }
 .project-result strong span { font: 400 .53em/1 Arial, sans-serif; vertical-align: .13em; }
 
+.public-work-title {
+  margin: 34px 0 7px;
+  font-size: clamp(25px, 2.5vw, 34px);
+}
 .repo-link {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr) auto;

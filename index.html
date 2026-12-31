@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f3f0e9">
-  <meta name="description" content="Madhan J’s portfolio, featuring work in agentic RAG, financial analysis, and document intelligence.">
+  <meta name="description" content="Madhan J — AI Engineer specializing in agentic AI, retrieval-augmented generation, document intelligence, backend development, and LLM evaluation. Available for new opportunities.">
   <title>Madhan J — AI Engineer</title>
   <link rel="preload" href="assets/instrument-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="assets/favicon.png" type="image/png">
@@ -28,10 +28,10 @@
   <main id="main" tabindex="-1">
     <section class="wrap hero" aria-labelledby="name">
       <div class="hero-copy">
-        <p class="eyebrow hero-role"><span aria-hidden="true"></span> AI Engineer</p>
+        <p class="eyebrow hero-role"><span aria-hidden="true"></span> AI Engineer · Open to opportunities</p>
         <h1 id="name">Madhan J</h1>
         <p class="hero-lede">I build AI systems that can show their work.</p>
-        <p class="hero-description">My work spans agentic retrieval, financial analysis, and document processing, with an emphasis on tracing results back to the source.</p>
+        <p class="hero-description">I have 1.5 years of hands-on experience, including research, building agentic RAG systems, multi-agent workflows, document intelligence, and Python backends. My focus is reliable AI that can be evaluated, traced, and trusted.</p>
         <div class="hero-actions">
           <a class="action-primary" href="#work">Explore my work <span class="arrow arrow-down" aria-hidden="true">↓</span></a>
           <a class="inline-link" href="https://github.com/Madhan14dev" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
@@ -53,16 +53,16 @@
 
       <article class="featured" aria-labelledby="audit-title">
         <div class="featured-story">
-          <p class="eyebrow project-category">Financial analysis</p>
-          <h3 id="audit-title">Financial Audit Assistant</h3>
-          <p>I built the part of the audit assistant that finds supporting records, analyzes financial data, and puts the results into a report.</p>
+          <p class="eyebrow project-category">Agentic RAG · Financial analysis</p>
+          <h3 id="audit-title">AI-Powered Audit Assistance</h3>
+          <p>I owned the end-to-end financial analysis workflow, from PDF and Excel ingestion and normalization to evidence retrieval, agent-driven analysis, and structured reporting.</p>
           <details class="case-notes">
             <summary>Read case study <span class="case-toggle" aria-hidden="true"></span></summary>
             <div class="case-body">
               <ul>
-                <li>I used LangChain and LangGraph to plan the analysis, choose which tools to run, and pause for human review.</li>
-                <li>I searched PDFs and Excel files by keyword and meaning, filtered matches by their metadata, merged the rankings with reciprocal rank fusion, and used BGE to put the most relevant matches first.</li>
-                <li>I added FastAPI checks for the report format, plus retries and fallbacks for failed steps. I used RAGAS, DeepEval, and Phoenix to test results and trace individual runs.</li>
+                <li>Implemented agent routing, planning, tool calling, memory, and human-in-the-loop review using LangChain and LangGraph.</li>
+                <li>Built hybrid retrieval with PostgreSQL and pgvector, semantic and keyword search, metadata filters, query expansion, reciprocal rank fusion (RRF), and BGE reranking.</li>
+                <li>Developed FastAPI backend components with Pydantic, Polars, DuckDB, and Valkey; integrated self-hosted vLLM inference, structured output validation, retries, and fallbacks. Evaluated workflows with RAGAS, DeepEval, Pytest, and Phoenix tracing.</li>
               </ul>
             </div>
           </details>
@@ -81,16 +81,16 @@
       <article class="project-row" aria-labelledby="documents-title">
         <div class="row-label">
           <p class="eyebrow">Legal documents</p>
-          <h3 id="documents-title">Legal Document Review</h3>
+          <h3 id="documents-title">Document Intelligence &amp; Workflow Automation</h3>
         </div>
         <div class="row-copy">
-          <p>I helped build software that reads scanned legal documents, pulls out key details, and flags issues for a person to review.</p>
+          <p>Contributed to an evidence-grounded document pipeline for OCR, layout analysis, LLM entity extraction, defect detection, and human review.</p>
           <details class="case-notes">
             <summary>Read case study <span class="case-toggle" aria-hidden="true"></span></summary>
             <div class="case-body">
               <ul>
-                <li>The software reads scanned text with OCR and uses page layout to find relevant details. I fixed deadlocks that could stall the steps that correct and verify the OCR results.</li>
-                <li>I fixed how the service saved its state in Redis and integrated API changes and database migrations into the Kafka-based workflow.</li>
+                <li>Resolved OCR repair and verification deadlocks that could stall distributed processing; validated the fixes through targeted regression testing.</li>
+                <li>Resolved Redis state persistence issues and integrated API contracts and database migrations in a Kafka-based architecture.</li>
               </ul>
             </div>
           </details>
@@ -101,10 +101,10 @@
       <article class="project-row" aria-labelledby="agreements-title">
         <div class="row-label">
           <p class="eyebrow">Document automation</p>
-          <h3 id="agreements-title">Extracting Data from Agreements</h3>
+          <h3 id="agreements-title">Intelligent Agreement Processing</h3>
         </div>
         <div class="row-copy">
-          <p>I built a tool that pulls fields from agreements and checks them against the original PDF. The models run on our own infrastructure.</p>
+          <p>Developed a self-hosted document extraction workflow that converts agreements into structured fields, validates them against source documents, and supports human review.</p>
           <details class="case-notes">
             <summary>Read case study <span class="case-toggle" aria-hidden="true"></span></summary>
             <div class="case-body">
@@ -117,6 +117,31 @@
         </div>
         <p class="project-result"><strong>80.6% <span aria-label="to">→</span> 90.3%</strong><span>accuracy on extracted fields in a test sample</span></p>
       </article>
+
+      <h3 class="public-work-title" id="public-projects-title">Public projects</h3>
+      <a class="repo-link" href="https://github.com/Madhan14dev/customer_support_agent" target="_blank" rel="noopener noreferrer">
+        <span class="eyebrow">Agentic AI</span>
+        <span class="repo-description"><strong>Warrant — Secure Customer Support Agent</strong><span>A LangGraph and FastAPI demo with policy-enforced tool calls, human approval, PostgreSQL isolation, idempotent actions, and adversarial safety tests.</span></span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="repo-link" href="https://github.com/Madhan14dev/LLM_evaluation_harness" target="_blank" rel="noopener noreferrer">
+        <span class="eyebrow">LLM evaluation · In progress</span>
+        <span class="repo-description"><strong>Shared LLM Evaluation Harness</strong><span>Deterministic RAG checks, versioned test datasets, seeded faults, and CI quality gates that block failing changes. No API key needed.</span></span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="repo-link" href="https://github.com/Madhan14dev/cardiosignal-studio" target="_blank" rel="noopener noreferrer">
+        <span class="eyebrow">Applied machine learning</span>
+        <span class="repo-description"><strong>CardioSignal Studio</strong><span>PyTorch models for PCG murmur classification and ECG wave segmentation, with FastAPI, React, and public research demos.</span></span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="repo-link" href="https://github.com/Madhan14dev/ml-validation-vs-future" target="_blank" rel="noopener noreferrer">
+        <span class="eyebrow">ML evaluation · In progress</span>
+        <span class="repo-description"><strong>Honest Tabular Evaluation</strong><span>A reproducible study of model validation versus future data, temporal splits, leakage prevention, and distribution shift.</span></span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
 
       <a class="repo-link" href="https://github.com/Madhan14dev/Stock-Alert-Automation-UiPath" target="_blank" rel="noopener noreferrer">
         <span class="eyebrow">Public repository</span>
@@ -132,16 +157,16 @@
       </div>
       <div class="career-list">
         <article>
-          <p class="eyebrow">Apr 2026 — Present</p>
+          <p class="eyebrow">Apr 2026 — Dec 2026</p>
           <h3>Associate Engineer</h3>
           <p class="organization">IITM Pravartak Technologies Foundation</p>
-          <p>I own the financial analysis workflow and contribute to document processing, self-hosted inference, and AI evaluation.</p>
+          <p>Owned a financial analysis workflow and built FastAPI services for agentic RAG, document processing, and self-hosted inference. Integrated API contracts and data pipelines; improved reliability with validation, regression tests, tracing, retries, and human review.</p>
         </article>
         <article>
           <p class="eyebrow">Jul 2025 — Mar 2026</p>
-          <h3>Intern</h3>
+          <h3>AI Research Intern</h3>
           <p class="organization">IITM Pravartak Technologies Foundation</p>
-          <p>Prepared and annotated data and helped train and evaluate chest auscultation models with PyTorch, CNNs, and Bi-LSTM.</p>
+          <p>Contributed to chest auscultation research through data preprocessing, annotation, model development, training, and evaluation with Python, PyTorch, CNNs, and Bi-LSTM.</p>
         </article>
         <article>
           <p class="eyebrow">Sep 2024 — Nov 2024</p>
@@ -157,15 +182,18 @@
         <h2 id="about-title">About</h2>
       </div>
       <div class="about-copy">
-        <p class="about-intro">I work across retrieval, backend engineering, and evaluation. I’m interested in making AI outputs easy to inspect so people can check the evidence and decide what to trust.</p>
+        <p class="about-intro">I’m an AI Engineer focused on building end-to-end, evidence-grounded applications. I work across agent orchestration, retrieval, document AI, backend services, and model evaluation. I’m open to AI Engineer, Generative AI, and AI Software Engineer roles.</p>
         <div class="education">
           <h3>B.Tech, Artificial Intelligence &amp; Data Science</h3>
-          <p>K.S. Rangasamy College of Technology · May 2026</p>
+          <p>K.S. Rangasamy College of Technology · May 2026 · CGPA 8.2/10</p>
         </div>
         <dl class="toolkit" aria-label="Technical toolkit">
-          <div><dt>AI &amp; retrieval</dt><dd>LangGraph, LangChain, hybrid search, reranking, vLLM</dd></div>
-          <div><dt>Backend &amp; data</dt><dd>Python, FastAPI, PostgreSQL, pgvector, Kafka, Redis</dd></div>
-          <div><dt>Evaluation &amp; ML</dt><dd>RAGAS, DeepEval, Phoenix, Pytest, PyTorch</dd></div>
+          <div><dt>Programming</dt><dd>Python, SQL, JavaScript, OOP, HTML, CSS</dd></div>
+          <div><dt>Generative &amp; agentic AI</dt><dd>RAG, multi-agent systems, LangChain, LangGraph, prompt engineering, tool calling, human-in-the-loop</dd></div>
+          <div><dt>Retrieval &amp; inference</dt><dd>pgvector, hybrid search, RRF, BGE reranking, vLLM, llama.cpp, Ollama, OCR</dd></div>
+          <div><dt>Backend &amp; data</dt><dd>FastAPI, Pydantic, REST APIs, PostgreSQL, Polars, DuckDB, Redis, Valkey, Kafka</dd></div>
+          <div><dt>Evaluation &amp; ML</dt><dd>RAGAS, DeepEval, Phoenix tracing, Pytest, Postman, Playwright, PyTorch, CNNs, Bi-LSTM</dd></div>
+          <div><dt>Engineering</dt><dd>Docker, Git, GitHub, Linux, CI regression checks</dd></div>
         </dl>
       </div>
     </section>
@@ -173,7 +201,7 @@
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap contact-inner">
         <div>
-          <h2 id="contact-title">Let’s connect.</h2>
+          <h2 id="contact-title">Let’s build reliable AI.</h2>
           <a class="contact-email" href="mailto:madhanjdeveloper@gmail.com">madhanjdeveloper@gmail.com <span class="arrow" aria-hidden="true">↗</span></a>
         </div>
         <div class="contact-links">
